@@ -1,0 +1,78 @@
+html{
+    font-family: sans-serif;
+}
+
+body{
+    margin: 0;
+    padding: 20px;
+    background-color: #212121;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+#wrapper{
+    width: 100%;
+    max-width: 450px;
+
+    background-color: #474747 ;
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+    border-radius: 15px;
+
+    box-sizing: border-box;
+}
+
+#subt{
+    background-color: #141414;
+    color: white;
+
+    width: 100%;
+    max-width: 250px;
+
+    height: 50px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-top: 15px;
+}
+
+#guessField{
+    border-radius: 12px;
+    height: 30px;
+    width: 100%;
+    max-width: 250px;
+}
+
+#guess,h1{
+    color: yellow;
+}
+
+@media(max-width: 500px){
+    #wrapper{
+        padding: 20px;
+    }
+    h1{
+        font-size: 28px;
+    }
+    #guess{
+        font-size: 40px;
+    }
+    p{
+        font-size: 14px;
+    }
+
+}
